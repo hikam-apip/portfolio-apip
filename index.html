@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <title>Apip – Portfolio IT</title>
+    <meta name="claude:search"
+        content="Portfolio personal branding seorang intern IT bernama Apip dari Bekasi. Isinya profil singkat, keahlian, proyek, dan pengalaman internship, dengan tampilan bersih bergaya situs SaaS modern, tombol hitam dan kartu abu muda.">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+
+<body>
+    <div class="pre" aria-hidden="true">
+        <div><b>apip</b><i></i></div>
+    </div>
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="logo" href="#top">apip</a>
+                <div class="links" id="nav-menu"><a href="#tentang">Tentang</a><a href="#proyek">Proyek</a><a
+                        href="#pengalaman">Pengalaman</a><a href="#testimoni">Testimoni</a></div>
+                <div class="nav-actions">
+                    <a class="btn nav-cta" href="#kontak">Hubungi aku</a>
+                    <button class="nav-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false"
+                        aria-controls="nav-menu"><span></span><span></span><span></span></button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <div class="nav-backdrop" aria-hidden="true"></div>
+
+    <main id="top">
+        <section class="herobg">
+            <div class="wrap hero">
+                <div>
+                    <h1>Aku Apip, membangun hal digital yang rapi dan berguna.</h1>
+                    <p class="sub">Intern di bidang IT, tinggal di Bekasi. Aku suka desain, coding, dan ngulik AI untuk
+                        bikin karya yang nyata, bukan sekadar hasil generate.</p>
+                    <p class="role">Aku seorang <span id="tw">designer</span><i class="caret"></i></p>
+                    <div class="row"><a class="btn" href="#proyek">Lihat proyek</a><a class="btn sec"
+                            href="#kontak">Ajak kolaborasi</a></div>
+                </div>
+                <div class="mock">
+                    <div class="who">
+                        <div class="av">A</div>
+                        <div><b>Apip</b><span>IT &amp; Desain · Bekasi</span></div>
+                    </div>
+                    <div class="slot"><span><span class="dot"></span>Internship di HSI</span><i>Berjalan</i></div>
+                    <div class="slot"><span>Proyek, desain, dan coding</span><i>Terbuka</i></div>
+                    <div class="slot"><span>Ngobrol soal kolaborasi</span><i>Kapan saja</i></div>
+                    <a class="btn" href="#kontak">Kirim pesan</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="strip">
+            <div class="wrap"><span class="pill">HTML &amp; CSS</span><span class="pill">Desain UI</span><span
+                    class="pill">Vibe coding</span><span class="pill">Prompting AI</span><span
+                    class="pill">Fotografi</span><span class="pill">Aset desain</span><span class="pill">Internship
+                    HSI</span><span class="pill">Bekasi</span></div>
+        </div>
+
+        <section id="tentang" class="alt">
+            <div class="wrap about">
+                <div>
+                    <div class="av">A</div>
+                </div>
+                <div>
+                    <h2>Tentang aku</h2>
+                    <p style="margin-top:16px">Aku Apip dari Bekasi. Sekarang aku lagi internship setahun di HSI, dan di
+                        sana aku belajar mengerjakan tugas IT secara nyata, dari awal sampai selesai.</p>
+                    <p>Di luar itu aku suka mendesain, memotret, dan ngulik vibe coding. Aku pakai AI sebagai alat
+                        bantu, lalu hasilnya aku rapikan sendiri supaya tetap punya karakter.</p>
+                    <div class="pills"><span class="pill">Desain</span><span class="pill">Vibe coding</span><span
+                            class="pill">Prompting aset desain</span><span class="pill">Fotografi</span><span
+                            class="pill">Tools AI</span></div>
+                    <div class="now">
+                        <div class="nowhead"><span class="dot"></span>Lagi apa sekarang</div>
+                        <ul>
+                            <li><b>Dikerjakan</b><span>Internship di HSI</span></li>
+                            <li><b>Dipelajari</b><span>Vibe coding dan desain dibantu AI</span></li>
+                            <li><b>Dibuat</b><span>Portfolio ini</span></li>
+                        </ul>
+                        <small>Diperbarui Desember 2026</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyek">
+            <div class="wrap">
+                <div class="sechead">
+                    <h2>Proyek</h2>
+                    <p>Hasil kerja yang pernah aku buat. Tiap proyek aku ceritakan singkat: masalahnya, yang aku
+                        kerjakan, dan hasilnya.</p>
+                </div>
+                <div class="chips" role="group" aria-label="Filter proyek"><button class="chip on"
+                        data-c="all">Semua</button><button class="chip" data-c="desain">Desain</button><button
+                        class="chip" data-c="coding">Coding</button><button class="chip"
+                        data-c="internship">Internship</button></div>
+                <div class="grid3" id="pgrid">
+                    <article class="card" tabindex="0" role="button" aria-label="Lihat detail proyek 1"
+                        data-cat="desain"
+                        data-detail="Ceritakan di sini: masalah yang ingin diselesaikan, peranmu, proses pengerjaan, dan hasil akhirnya. Tambahkan angka atau dampak nyata kalau ada.">
+                        <div class="shot s1">Taruh screenshot proyek di sini</div>
+                        <h3>Nama proyek 1</h3>
+                        <p>Satu kalimat tentang masalah yang diselesaikan, lalu peranmu dan hasilnya.</p>
+                        <div class="pills"><span class="pill">HTML/CSS</span><span class="pill">Desain</span></div>
+                    </article>
+                    <article class="card" tabindex="0" role="button" aria-label="Lihat detail proyek 2"
+                        data-cat="coding"
+                        data-detail="Ceritakan di sini: masalah yang ingin diselesaikan, peranmu, proses pengerjaan, dan hasil akhirnya. Tambahkan angka atau dampak nyata kalau ada.">
+                        <div class="shot s2">Taruh screenshot proyek di sini</div>
+                        <h3>Nama proyek 2</h3>
+                        <p>Satu kalimat tentang masalah yang diselesaikan, lalu peranmu dan hasilnya.</p>
+                        <div class="pills"><span class="pill">Vibe coding</span><span class="pill">AI</span></div>
+                    </article>
+                    <article class="card" tabindex="0" role="button" aria-label="Lihat detail proyek 3"
+                        data-cat="internship"
+                        data-detail="Ceritakan di sini: masalah yang ingin diselesaikan, peranmu, proses pengerjaan, dan hasil akhirnya. Tambahkan angka atau dampak nyata kalau ada.">
+                        <div class="shot s3">Taruh screenshot proyek di sini</div>
+                        <h3>Nama proyek 3</h3>
+                        <p>Satu kalimat tentang masalah yang diselesaikan, lalu peranmu dan hasilnya.</p>
+                        <div class="pills"><span class="pill">Internship HSI</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="folder" class="foldersec">
+            <div class="wrap">
+                <div class="sechead">
+                    <h2>Folder karya</h2>
+                    <p>Karyaku dikelompokkan per kategori. Di laptop, arahkan kursor ke folder untuk melihat isinya.</p>
+                </div>
+                <div class="fgrid">
+                    <div class="folder f1"><span class="paper"></span><span class="paper p2"></span>
+                        <div class="fr"><b>Desain</b><small>poster, UI, feed</small></div>
+                    </div>
+                    <div class="folder f2"><span class="paper"></span><span class="paper p2"></span>
+                        <div class="fr"><b>Coding</b><small>web dan eksperimen</small></div>
+                    </div>
+                    <div class="folder f3"><span class="paper"></span><span class="paper p2"></span>
+                        <div class="fr"><b>Internship HSI</b><small>hasil kerja</small></div>
+                    </div>
+                    <div class="folder f4"><span class="paper"></span><span class="paper p2"></span>
+                        <div class="fr"><b>Fotografi</b><small>hasil jepretan</small></div>
+                    </div>
+                    <div class="folder f5"><span class="paper"></span><span class="paper p2"></span>
+                        <div class="fr"><b>Aset AI</b><small>prompt dan aset</small></div>
+                    </div>
+                    <div class="folder f6"><span class="paper"></span><span class="paper p2"></span>
+                        <div class="fr"><b>Sertifikat</b><small>bukti belajar</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pengalaman" class="alt">
+            <div class="wrap">
+                <div class="sechead">
+                    <h2>Pengalaman</h2>
+                </div>
+                <div class="tl">
+                    <h3>Intern IT di HSI</h3>
+                    <small>Juli 2026 – Juli 2027</small>
+                    <p>Internship setahun. Tulis di sini 2–3 hal yang kamu kerjakan dan hasil nyatanya, misalnya
+                        "membuat…", "merapikan…", "membantu…".</p>
+                    <div class="meter" role="img" aria-label="Progres internship">
+                        <div class="mfill"></div>
+                    </div><small class="ml" id="mlabel">Sekitar 6 dari 12 bulan sudah berjalan</small>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimoni">
+            <div class="wrap">
+                <div class="sechead">
+                    <h2>Kata mereka tentang aku</h2>
+                    <p>Penilaian dari orang yang pernah bekerja atau belajar bareng aku.</p>
+                </div>
+                <div class="grid3">
+                    <article class="card tcard">
+                        <div class="stars">★★★★★</div>
+                        <p class="q">Tulis kutipan asli dari pembimbing, rekan kerja, atau teman di sini. Cukup 1–3
+                            kalimat.</p>
+                        <div class="who">
+                            <div class="av">NP</div>
+                            <div><b>Nama pemberi testimoni</b><span>Jabatan, Instansi</span></div>
+                        </div>
+                    </article>
+                    <article class="card tcard">
+                        <div class="stars">★★★★★</div>
+                        <p class="q">Tulis kutipan asli dari pembimbing, rekan kerja, atau teman di sini. Cukup 1–3
+                            kalimat.</p>
+                        <div class="who">
+                            <div class="av">NP</div>
+                            <div><b>Nama pemberi testimoni</b><span>Jabatan, Instansi</span></div>
+                        </div>
+                    </article>
+                    <article class="card tcard">
+                        <div class="stars">★★★★★</div>
+                        <p class="q">Tulis kutipan asli dari pembimbing, rekan kerja, atau teman di sini. Cukup 1–3
+                            kalimat.</p>
+                        <div class="who">
+                            <div class="av">NP</div>
+                            <div><b>Nama pemberi testimoni</b><span>Jabatan, Instansi</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="kontak">
+            <div class="wrap">
+                <div class="cta">
+                    <h2>Punya proyek atau ide?</h2>
+                    <p>Ayo ngobrol. Aku senang belajar dan kerja bareng orang baru.</p>
+                    <div class="row"><a class="btn" href="https://wa.me/6281234567890" target="_blank"
+                            rel="noopener">WhatsApp</a><a class="btn sec" href="mailto:emailkamu@contoh.com">Email</a><a
+                            class="btn sec" href="cv-apip.pdf" download>Download CV</a><a class="btn sec"
+                            href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a
+                            class="btn sec" href="https://www.instagram.com/" target="_blank"
+                            rel="noopener">Instagram</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <dialog id="pd" class="pd"><button class="x" aria-label="Tutup">×</button>
+        <div class="pdshot"></div>
+        <div class="pdbody">
+            <h3 id="pdt"></h3>
+            <p id="pdd"></p>
+            <div class="pills" id="pdp"></div>
+            <div class="row"><a class="btn" href="https://example.com" target="_blank" rel="noopener">Lihat demo</a><a
+                    class="btn sec" href="https://github.com/" target="_blank" rel="noopener">Kode di GitHub</a></div>
+        </div>
+    </dialog>
+
+    <footer class="ft">
+        <div class="wrap">
+            <div class="ftgrid">
+                <div class="ftbrand">
+                    <div class="logo">apip</div>
+                    <p>IT &amp; Desain dari Bekasi. Lagi belajar, bikin karya, dan terbuka buat kolaborasi.</p><a
+                        class="btn up" href="#top">Kembali ke atas ↑</a>
+                </div>
+                <div>
+                    <h4>Menu</h4><a href="#tentang">Tentang</a><a href="#proyek">Proyek</a><a
+                        href="#pengalaman">Pengalaman</a><a href="#testimoni">Testimoni</a>
+                </div>
+                <div>
+                    <h4>Kontak</h4><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a><a
+                        href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                </div>
+            </div>
+            <div class="ftbar"><span>© 2026 Apip. Semua hak dilindungi.</span><span>Dibuat dengan semangat belajar di
+                    Bekasi</span></div>
+        </div>
+    </footer>
+    <div class="fs" role="group" aria-label="Pilih gaya font"><button data-f="a" aria-pressed="true">A<span class="n"> ·
+                Bricolage</span></button><button data-f="b" aria-pressed="false">B<span class="n"> · Space
+                Grotesk</span></button><button data-f="c" aria-pressed="false">C<span class="n"> ·
+                Fraunces</span></button></div>
+    <div class="prog" aria-hidden="true"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
